@@ -1,0 +1,57 @@
+body {
+  background: #f4f6fb;
+  font-family: Arial;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Cards Layout */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* Card Base */
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Gradients */
+.gradient1 {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+}
+
+.gradient2 {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.gradient3 {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Chart */
+.chart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

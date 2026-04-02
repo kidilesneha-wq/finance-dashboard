@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6fb;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Login Card */
+.login-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.password-box {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 10px;
+}
+
+.password-box button {
+  padding: 10px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+}
+
+.login-btn {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.role {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.role.admin {
+  color: green;
+}
+
+.role.viewer {
+  color: gray;
+}
+
+/* Form Card */
+.form-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* List */
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.item.income {
+  border-left: 5px solid green;
+}
+
+.item.expense {
+  border-left: 5px solid red;
+}
+
+.amount {
+  font-weight: bold;
+}
+
+.type {
+  font-size: 12px;
+  color: gray;
+}
+
+.item button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
